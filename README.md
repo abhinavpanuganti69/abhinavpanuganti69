@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 AI & Machine Learning Engineer | B.Tech CSE (AI & ML) | Building Intelligent Systems with Python & Java
 
 
